@@ -13,6 +13,17 @@ CHECKLIST FOR THIS PAGE:
 
 # Experience & Education
 
+## Education
+
+### Bachelor of Science in Geographic Information Science and Technology
+**The University of Tennessee, Knoxville** | *August 2023 – Current; expected graduation May 2027*
+
+Cumulative GPA: 3.74
+
+</div>
+
+---
+
 ## Work Experience
 
 <div class="timeline" markdown>
@@ -54,9 +65,6 @@ CHECKLIST FOR THIS PAGE:
 
 - Worked with a section of the Appalachian Justice Research Lab to study local crimmigration machinery and its impacts on families and communities
 - Produced interactive maps and figures to document sites of arrest/detention, transportation infrastructure, and arrest-record statistics since January 2026
-- Built a GIS model to examine the geographic distribution of traffic “checkpoint” immigration enforcement on the Latino community in Knox County, TN
-- Wrote a research paper on creating a community GIS tool, including ethical and informational considerations and potential benefits
-- Collaborated with community stakeholders to support participatory and equitable design
 
 </div>
 
@@ -68,8 +76,6 @@ CHECKLIST FOR THIS PAGE:
 - Manually mapped over 450 glacier boundaries in the Wind River Range, Wyoming in Google Earth Pro
 - Reconstructed glacier change between 1963–1974 and 2020 by developing and applying geomorphic classification techniques based on DEM differencing and Welch’s t-test
 - Revealed significant glacier area and volume loss from 1963–1974 to 2015, including a 49% reduction in glacier area and a 52% reduction in volume
-- Presented research at UTK’s Exhibition of Undergraduate Research and Creative Achievement (EURēCA) in Spring 2026 and at GSA Connects 2026 in Denver, Colorado
-- Co-authored “Closing Data Gaps in Regional Glacier Trends of the Wind River Range, Wyoming, USA” in *Glacies* (2026)
 
 </div>
 
@@ -79,17 +85,6 @@ CHECKLIST FOR THIS PAGE:
 *May 2025 – July 2025 | Knoxville, TN*
 
 - Transcribed 15 interviews on topics of Appalachia’s political transition using Otter AI and manual edits
-
-</div>
-
-<div class="timeline-entry" markdown>
-
-### Venice Coastal Flood Vulnerability Project — University of Tennessee Knoxville
-*October 2025 – December 2025 | Knoxville, TN*
-
-- Calculated and mapped coastal vulnerability based on multiple sea-level rise scenarios using elevation and distance from the coast
-- Worked with Python libraries including geopandas, rasterio, numpy, matplotlib, and shapely
-- Produced spatial analyses and visualizations to assess flood risk in the Venice region
 
 </div>
 
@@ -141,7 +136,7 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="timeline-entry" markdown>
 
-### GSA Connects 2026 — Virtual
+### GSA Connects 2026
 *October 2026*
 
 - “Reconstructing the extent and timing of Late Quaternary glaciations”
@@ -161,30 +156,17 @@ CHECKLIST FOR THIS PAGE:
 
 ---
 
-## Education
-
-### Bachelor of Science in Geographic Information Science and Technology
-**The University of Tennessee, Knoxville** | *August 2023 – Current; expected graduation May 2027*
-
-Cumulative GPA: 3.74
-
----
-
 ## Relevant Coursework
 
 - **GIST Coursework:** Geovisualization and GIScience; Our Digital Earth; Human Dimensions in GIScience; First Steps in GIS Programming; Intermediate GIScience; Quantitative Methods in Geography; GIS for Terrain Analysis; Remote Sensing of the Environment; GIS in the Community
 - **Geography Coursework:** Sustainable Human Geographies; Sustainability Principles and Practices; Landscapes and Environmental Change; Sustainable Development in Appalachia; Environmental Ethics; Intro to Urban Studies; Weather and Climate Change; Core Concepts of Cultural Geography
-- **Quantitative Methods in Geography** — Fall 2025
-  - R and R Studio software and statistical reasoning within geographical concepts.
-- **Contemporary Urban Spaces** — Fall 2025
-  - Geographical concepts related to socio-cultural changes in contemporary urban spaces
 
 ---
 
 ## Skills & Certifications
 
 - **GIS Software:** ArcGIS Enterprise software, QGIS, Google Earth Pro
-- **Programming:** Python (intermediate; geopandas, rasterio, numpy, matplotlib, shapely); R (intermediate; RStudio)
+- **Programming:** Python (intermediate; geopandas, rasterio, numpy, matplotlib, geemap); R (intermediate; RStudio)
 - **Equipment:** 3D printing, laser cutting, sewing, embroidery
 - **Languages:** English (native), Italian (native), Spanish (intermediate)
-- **Certifications:** 3D Printing Certification (University of Tennessee Knoxville, 2025)
+- **Certifications:** Social and Behavioral Research - Basic/Refresher (CITI Program)
